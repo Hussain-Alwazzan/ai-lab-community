@@ -1,0 +1,31 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#1f4d3a"/>
+  <!-- dot grid -->
+  <defs>
+    <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.2" fill="rgba(244,236,216,0.12)"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <!-- tape label strip -->
+  <rect x="72" y="72" width="220" height="32" rx="3" fill="#e8dfc2" opacity="0.9"/>
+  <text x="182" y="93" font-family="monospace" font-size="11" fill="#1f4d3a" text-anchor="middle" letter-spacing="3" font-weight="600" text-transform="uppercase">A FIELD NOTEBOOK</text>
+  <!-- headline -->
+  <text x="72" y="210" font-family="Georgia, serif" font-size="80" fill="#f4ecd8" font-weight="700" letter-spacing="-2">Build with AI,</text>
+  <text x="72" y="300" font-family="Georgia, serif" font-size="80" fill="#c96f4e" font-style="italic" font-weight="700" letter-spacing="-2">the craftsmanship way.</text>
+  <!-- sub -->
+  <text x="72" y="375" font-family="monospace" font-size="22" fill="rgba(244,236,216,0.7)" letter-spacing="1">A community for builders who ship real AI systems.</text>
+  <text x="72" y="405" font-family="monospace" font-size="22" fill="rgba(244,236,216,0.7)" letter-spacing="1">Built in Kuwait. Open to builders everywhere.</text>
+  <!-- bottom bar -->
+  <rect x="0" y="560" width="1200" height="70" fill="rgba(0,0,0,0.25)"/>
+  <text x="72" y="604" font-family="monospace" font-size="18" fill="rgba(244,236,216,0.6)" letter-spacing="2">AI LAB COMMUNITY · EST. 2026 · KUWAIT</text>
+  <text x="1128" y="604" font-family="monospace" font-size="18" fill="rgba(244,236,216,0.6)" text-anchor="end" letter-spacing="1">ailabcommunity.com</text>
+  <!-- stamp -->
+  <g transform="translate(980, 180) rotate(8)">
+    <rect x="-70" y="-70" width="140" height="140" rx="4" fill="none" stroke="#c96f4e" stroke-width="3" opacity="0.85"/>
+    <rect x="-60" y="-60" width="120" height="120" rx="2" fill="none" stroke="#c96f4e" stroke-width="1.5" opacity="0.55"/>
+    <text x="0" y="-22" font-family="monospace" font-size="11" fill="#c96f4e" text-anchor="middle" letter-spacing="3" opacity="0.85">APPLICATIONS</text>
+    <text x="0" y="14" font-family="Georgia, serif" font-size="36" fill="#c96f4e" text-anchor="middle" font-weight="700" opacity="0.85">N°01</text>
+    <text x="0" y="42" font-family="monospace" font-size="11" fill="#c96f4e" text-anchor="middle" letter-spacing="3" opacity="0.85">OPEN</text>
+  </g>
+</svg>
